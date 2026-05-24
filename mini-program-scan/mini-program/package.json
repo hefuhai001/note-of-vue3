@@ -1,0 +1,27 @@
+{
+  "name": "mini-program",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5"
+  },
+  "dependencies": {
+    "vue": "^3.5.29"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "^3.0.0-alpha-5000320260310001",
+    "@dcloudio/uni-mp-weixin": "^3.0.0-alpha-5000320260310001",
+    "@dcloudio/uni-ui": "^1.5.11",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-5000320260310001",
+    "sass": "^1.86.3",
+    "sass-loader": "^16.0.5",
+    "vite": "^5.2.8"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
